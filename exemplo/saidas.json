@@ -1,0 +1,23 @@
+{
+  "nome": "recibo-da-padaria",
+  "antes": {
+    "cliente": "Marina",
+    "itens": [
+      "pão francês",
+      "café"
+    ],
+    "pagamento": "pix",
+    "total": 18.5
+  },
+  "depois": {
+    "cliente": "Marina",
+    "entrega": "balcão",
+    "itens": [
+      "bolo de cenoura",
+      "pão francês",
+      "café"
+    ],
+    "pagamento": "cartão",
+    "total": 32.9
+  }
+}
