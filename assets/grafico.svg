@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380">
+<rect width="720" height="380" fill="#e9dec9"/>
+<text x="24" y="38" font-family="Georgia,serif" font-size="20" fill="#3a3128">ARA 737 — linhas da demo por tipo</text>
+<text x="24" y="62" font-family="monospace" font-size="13" fill="#7a6a52">snapshot "recibo-da-padaria" · veredito mudou · foto antes × depois</text>
+<g transform="rotate(-2 109 210)">
+<rect x="44" y="84" width="130" height="238" fill="#fffdf6" stroke="#d8c9a3"/>
+<rect x="56" y="96" width="106" height="174" fill="#20242a"/>
+<rect x="56" y="96" width="106" height="174" fill="#5b7a8c"/>
+<text x="109" y="300" text-anchor="middle" font-family="'Segoe Print','Comic Sans MS',cursive" font-size="16" fill="#31456b">iguais</text>
+<text x="109" y="320" text-anchor="middle" font-family="monospace" font-size="17" fill="#3a3128">7</text>
+</g>
+<g transform="rotate(1.6 281 210)">
+<rect x="216" y="84" width="130" height="238" fill="#fffdf6" stroke="#d8c9a3"/>
+<rect x="228" y="96" width="106" height="174" fill="#20242a"/>
+<rect x="228" y="203" width="106" height="67" fill="#2e7d4f"/>
+<text x="281" y="300" text-anchor="middle" font-family="'Segoe Print','Comic Sans MS',cursive" font-size="16" fill="#31456b">adições</text>
+<text x="281" y="320" text-anchor="middle" font-family="monospace" font-size="17" fill="#3a3128">2</text>
+</g>
+<g transform="rotate(-2 453 210)">
+<rect x="388" y="84" width="130" height="238" fill="#fffdf6" stroke="#d8c9a3"/>
+<rect x="400" y="96" width="106" height="174" fill="#20242a"/>
+<rect x="400" y="246" width="106" height="24" fill="#c62f24"/>
+<text x="453" y="300" text-anchor="middle" font-family="'Segoe Print','Comic Sans MS',cursive" font-size="16" fill="#31456b">remoções</text>
+<text x="453" y="320" text-anchor="middle" font-family="monospace" font-size="17" fill="#3a3128">0</text>
+</g>
+<g transform="rotate(1.6 625 210)">
+<rect x="560" y="84" width="130" height="238" fill="#fffdf6" stroke="#d8c9a3"/>
+<rect x="572" y="96" width="106" height="174" fill="#20242a"/>
+<rect x="572" y="203" width="106" height="67" fill="#e8912d"/>
+<text x="625" y="300" text-anchor="middle" font-family="'Segoe Print','Comic Sans MS',cursive" font-size="16" fill="#31456b">alterações</text>
+<text x="625" y="320" text-anchor="middle" font-family="monospace" font-size="17" fill="#3a3128">2</text>
+</g>
+</svg>
